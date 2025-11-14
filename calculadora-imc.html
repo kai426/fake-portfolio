@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Projeto - Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="project-detail.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            Kaíky <span>Developer</span>
+        </a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">Sobre</a>
+            <a href="index.html#services">Serviços</a>
+            <a href="index.html#projects" class="active">Projetos</a>
+            <a href="index.html#contact">Contato</a>
+        </nav>
+
+        <button class="gradient-btn">Contate-me</button>
+    </header>
+
+    <main>
+        <section class="project-detail-section">
+            <div class="container">
+                <h1 class="project-title">Calculadora de IMC (Índice de Massa Corporal)</h1>
+                <div class="project-content">
+                    <h2>Visão Geral</h2>
+                    <p>Esta é uma moderna aplicação de <strong>Calculadora de IMC</strong> desenvolvida utilizando o framework <strong>React</strong> e gerenciamento de estado com <strong>Zustand</strong>. O projeto demonstra proficiência em desenvolvimento <em>frontend</em> com bibliotecas e ferramentas atuais, oferecendo uma experiência de usuário fluida e reativa.</p>
+
+                    <h2>Tecnologias Utilizadas</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tecnologia</th>
+                                <th>Propósito</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>React</strong></td>
+                                <td>Biblioteca JavaScript para construção da interface de usuário.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vite</strong></td>
+                                <td>Ferramenta de <em>build</em> rápido para desenvolvimento frontend.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Zustand</strong></td>
+                                <td>Biblioteca leve para gerenciamento de estado global (altura e peso).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tailwind CSS</strong></td>
+                                <td>Framework CSS utilitário para estilização rápida e responsiva.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>TanStack Query</strong></td>
+                                <td>Gerenciamento de estado assíncrono (simulando uma chamada de API para o cálculo).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>Funcionalidades e Arquitetura</h2>
+                    <p>O projeto segue uma arquitetura moderna de <em>frontend</em>, separando a lógica de estado, a interface e a comunicação com o servidor (simulada):</p>
+                    <ul>
+                        <li><strong>Gerenciamento de Estado (Zustand):</strong> O estado de <code>altura</code> e <code>peso</code> é gerenciado globalmente, garantindo que a interface seja atualizada de forma reativa.</li>
+                        <li><strong>Comunicação Assíncrona (TanStack Query):</strong> O cálculo do IMC é tratado como uma operação assíncrona (simulando uma chamada de API <code>calculateIMC</code>), demonstrando o uso de <em>hooks</em> de consulta para gerenciar estados de <code>loading</code>, <code>error</code> e <code>data</code>.</li>
+                        <li><strong>Design System (Tailwind CSS):</strong> A estilização é feita com Tailwind CSS, o que resulta em um design limpo, responsivo e facilmente customizável.</li>
+                        <li><strong>Cálculo de IMC:</strong> O cálculo segue a fórmula padrão: $\text{IMC} = \frac{\text{Peso (kg)}}{\text{Altura}^2 (\text{m})}$. O resultado é classificado em categorias (Abaixo do Peso, Peso Normal, Sobrepeso, Obesidade).</li>
+                    </ul>
+                    
+                    <h3>Link do Projeto</h3>
+                    <p><a href="https://calculadora-imc-six-navy.vercel.app/" target="_blank" class="btn">Ver Calculadora de IMC</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#">
+                <i class="bx bxl-github"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-linkedin-square"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-twitter"></i>
+            </a>
+        </div>
+
+        <ul class="list">
+            <li>
+                <a href="#">FAQ</a>
+            </li>
+
+            <li>
+                <a href="index.html#services">Serviços</a>
+            </li>
+
+            <li>
+                <a href="index.html#about">Sobre</a>
+            </li>
+
+            <li>
+                <a href="index.html#projects">Projetos</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact">Contato</a>
+            </li>
+        </ul>
+
+        <p class="copyright">Copyright © 2025 Kaíky Developer</p>
+    </footer>
+</body>
+
+</html>

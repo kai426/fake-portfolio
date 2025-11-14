@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Projeto - Calculadora de Impostos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="project-detail.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            Kaíky <span>Developer</span>
+        </a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">Sobre</a>
+            <a href="index.html#services">Serviços</a>
+            <a href="index.html#projects" class="active">Projetos</a>
+            <a href="index.html#contact">Contato</a>
+        </nav>
+
+        <button class="gradient-btn">Contate-me</button>
+    </header>
+
+    <main>
+        <section class="project-detail-section">
+            <div class="container">
+                <h1 class="project-title">Calculadora de Impostos (CLT vs. PJ)</h1>
+                <div class="project-content">
+                    <h2>Visão Geral</h2>
+                    <p>Esta aplicação web é uma ferramenta financeira para auxiliar na comparação e cálculo de impostos e rendimentos para profissionais que trabalham sob o regime <strong>CLT (Consolidação das Leis do Trabalho)</strong> e <strong>PJ (Pessoa Jurídica)</strong> no Brasil. O objetivo é fornecer uma estimativa clara do salário líquido ou lucro líquido, considerando as principais deduções e regimes tributários.</p>
+
+                    <h2>Tecnologias Utilizadas</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tecnologia</th>
+                                <th>Propósito</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>HTML5</strong></td>
+                                <td>Estrutura dos formulários e do relatório de resultados.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CSS3</strong></td>
+                                <td>Estilização e layout responsivo.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>JavaScript</strong></td>
+                                <td>Implementação das regras de cálculo e manipulação da interface de usuário.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>Funcionalidades e Regras de Negócio</h2>
+                    <p>O projeto implementa regras de cálculo complexas baseadas na legislação fiscal brasileira (tabelas de 2024):</p>
+                    
+                    <h3>Cálculo CLT</h3>
+                    <ul>
+                        <li><strong>INSS:</strong> Cálculo progressivo por faixas de alíquotas (7.5% a 14%) sobre o salário bruto.</li>
+                        <li><strong>IRRF:</strong> Cálculo do Imposto de Renda Retido na Fonte, considerando a dedução do INSS e a dedução por dependente, aplicando a tabela progressiva do IR.</li>
+                        <li><strong>FGTS:</strong> Cálculo do Fundo de Garantia por Tempo de Serviço (8% do salário bruto).</li>
+                        <li><strong>Salário Líquido:</strong> Salário Bruto menos INSS e IRRF.</li>
+                    </ul>
+
+                    <h3>Cálculo PJ</h3>
+                    <ul>
+                        <li><strong>Simples Nacional:</strong> Cálculo simplificado com alíquota fixa de 6% (Anexo III).</li>
+                        <li><strong>Lucro Presumido:</strong> Cálculo mais detalhado, incluindo impostos federais (PIS, COFINS, IRPJ, CSLL) e municipais (ISS), com base na presunção de lucro de 32% para serviços.</li>
+                    </ul>
+                    <p>O resultado é exibido em um relatório detalhado, permitindo ao usuário entender a composição dos descontos e o valor final recebido.</p>
+                    
+                    <h3>Link do Projeto</h3>
+                    <p><a href="https://calculadora-impostos-eight.vercel.app/" target="_blank" class="btn">Ver Calculadora de Impostos</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#">
+                <i class="bx bxl-github"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-linkedin-square"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-twitter"></i>
+            </a>
+        </div>
+
+        <ul class="list">
+            <li>
+                <a href="#">FAQ</a>
+            </li>
+
+            <li>
+                <a href="index.html#services">Serviços</a>
+            </li>
+
+            <li>
+                <a href="index.html#about">Sobre</a>
+            </li>
+
+            <li>
+                <a href="index.html#projects">Projetos</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact">Contato</a>
+            </li>
+        </ul>
+
+        <p class="copyright">Copyright © 2025 Kaíky Developer</p>
+    </footer>
+</body>
+
+</html>

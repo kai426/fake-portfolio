@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Projeto - Calculadora RPN</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="project-detail.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            Kaíky <span>Developer</span>
+        </a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">Sobre</a>
+            <a href="index.html#services">Serviços</a>
+            <a href="index.html#projects" class="active">Projetos</a>
+            <a href="index.html#contact">Contato</a>
+        </nav>
+
+        <button class="gradient-btn">Contate-me</button>
+    </header>
+
+    <main>
+        <section class="project-detail-section">
+            <div class="container">
+                <h1 class="project-title">Calculadora RPN (Notação Polonesa Reversa)</h1>
+                <div class="project-content">
+                    <h2>Visão Geral</h2>
+                    <p>Este projeto é uma <strong>calculadora web</strong> funcional que se destaca pela sua complexa lógica de processamento. Ao invés de usar a função <code>eval()</code> do JavaScript, que é insegura e limitada, a calculadora foi desenvolvida para processar expressões matemáticas utilizando o algoritmo <strong>Shunting-Yard</strong> para converter a notação infixa (a forma como escrevemos as expressões, como <code>2 + 3 * 4</code>) para a <strong>Notação Polonesa Reversa (RPN)</strong>, e então avaliar a expressão RPN resultante.</p>
+
+                    <h2>Tecnologias Utilizadas</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tecnologia</th>
+                                <th>Propósito</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>HTML5</strong></td>
+                                <td>Estrutura da interface do usuário.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CSS3</strong></td>
+                                <td>Estilização moderna e responsiva.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>JavaScript</strong></td>
+                                <td>Implementação da lógica de cálculo (Shunting-Yard e RPN) e manipulação do DOM.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Local Storage</strong></td>
+                                <td>Armazenamento do histórico de cálculos.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>Funcionalidades e Desafios Técnicos</h2>
+                    <p>O principal desafio técnico superado neste projeto foi a implementação do algoritmo <strong>Shunting-Yard</strong> e da <strong>Avaliação RPN</strong>.</p>
+                    <ul>
+                        <li><strong>Tokenização:</strong> A expressão de entrada é dividida em <em>tokens</em> (números, operadores e parênteses), tratando casos especiais como números negativos.</li>
+                        <li><strong>Shunting-Yard (Infixo para RPN):</strong> Este algoritmo utiliza uma fila de saída e uma pilha de operadores para reordenar a expressão, garantindo que a <strong>precedência de operadores</strong> (multiplicação e divisão antes de adição e subtração) e o uso de <strong>parênteses</strong> sejam respeitados.</li>
+                        <li><strong>Avaliação RPN:</strong> A expressão em RPN é avaliada usando uma pilha. Números são empurrados para a pilha; quando um operador é encontrado, os dois números mais recentes são retirados, a operação é aplicada, e o resultado é empurrado de volta.</li>
+                        <li><strong>Histórico de Cálculos:</strong> O projeto armazena o histórico de todas as operações realizadas no <code>Local Storage</code> do navegador, permitindo que o usuário revise seus cálculos anteriores.</li>
+                    </ul>
+                    
+                    <h3>Link do Projeto</h3>
+                    <p><a href="https://calculadora-ivory-omega.vercel.app/" target="_blank" class="btn">Ver Calculadora RPN</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#">
+                <i class="bx bxl-github"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-linkedin-square"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-twitter"></i>
+            </a>
+        </div>
+
+        <ul class="list">
+            <li>
+                <a href="#">FAQ</a>
+            </li>
+
+            <li>
+                <a href="index.html#services">Serviços</a>
+            </li>
+
+            <li>
+                <a href="index.html#about">Sobre</a>
+            </li>
+
+            <li>
+                <a href="index.html#projects">Projetos</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact">Contato</a>
+            </li>
+        </ul>
+
+        <p class="copyright">Copyright © 2025 Kaíky Developer</p>
+    </footer>
+</body>
+
+</html>

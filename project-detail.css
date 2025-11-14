@@ -1,0 +1,118 @@
+.project-detail-section {
+    min-height: 100vh;
+    padding-top: 15rem; /* Ajuste para o cabeçalho fixo */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.project-detail-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.project-title {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.project-content h2 {
+    font-size: 3.5rem;
+    margin-top: 4rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid var(--main-color);
+    padding-bottom: 0.5rem;
+}
+
+.project-content h3 {
+    font-size: 2.5rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--main-color);
+}
+
+.project-content p {
+    font-size: 1.8rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.project-content ul {
+    list-style-type: disc;
+    margin-left: 3rem;
+    margin-bottom: 2rem;
+}
+
+.project-content ul li {
+    font-size: 1.6rem;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+/* Estilo para a tabela de tecnologias */
+.project-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-size: 1.6rem;
+    text-align: left;
+}
+
+.project-content th, .project-content td {
+    padding: 12px 15px;
+    border: 1px solid var(--second-bg-color);
+}
+
+.project-content th {
+    background-color: var(--main-color);
+    color: black;
+    font-weight: 700;
+}
+
+.project-content tr:nth-child(even) {
+    background-color: var(--second-bg-color);
+}
+
+.project-content tr:hover {
+    background-color: rgba(234, 88, 12, 0.2); /* Cor principal com transparência */
+}
+
+/* Estilo para código inline e blocos de código */
+.project-content code {
+    background-color: var(--second-bg-color);
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+    font-family: 'Consolas', 'Monospace';
+    color: var(--main-color);
+}
+
+.project-content pre {
+    background-color: var(--second-bg-color);
+    padding: 1rem;
+    border-radius: 5px;
+    overflow-x: auto;
+    margin-bottom: 2rem;
+}
+
+.project-content pre code {
+    background-color: transparent;
+    padding: 0;
+    color: var(--text-color);
+}
+
+/* Estilo para ênfase (negrito) */
+.project-content strong {
+    color: var(--main-color);
+}
+
+/* Estilo para citações (blockquotes) */
+.project-content blockquote {
+    border-left: 5px solid var(--main-color);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    color: #aaa;
+}
